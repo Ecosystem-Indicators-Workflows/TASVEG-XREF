@@ -169,12 +169,15 @@ target_high_confidence = np.where(high_confidence, target_arr, np.nan)
 ```
 
 ## FAIR Check
+
 What it does:
+
 - Assesses a workflow repository against the ARDC FAIR Software Checklist v0.2 and EIW’s target scores.
 - Scores 15 questions across Findable, Accessible, Interoperable, and Reusable.
 - Reports evidence for points earned and specific gaps to address.
 
 How it works:
+
 - The R script checks repository evidence such as tracked files, README instructions, licences, Git tags, data formats, dependency files, and citation metadata.
 - A YAML settings file supplies details that the script can’t reliably detect, such as output formats, whether input data is included, and any evidence overrides.
 - It compares each current score with the EIW target and totals the results by FAIR principle.
