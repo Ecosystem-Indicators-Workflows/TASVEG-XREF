@@ -172,7 +172,7 @@ target_high_confidence = np.where(high_confidence, target_arr, np.nan)
 
 What it does:
 
-- Assesses a workflow repository against the ARDC FAIR Software Checklist v0.2 and EIW’s target scores.
+- Assesses a workflow repository against the [ARDC FAIR Software Checklist v0.2](https://fairsoftwarechecklist.net/v0.2/) and EIW’s target scores.
 - Scores 15 questions across Findable, Accessible, Interoperable, and Reusable.
 - Reports evidence for points earned and specific gaps to address.
 
