@@ -29,10 +29,13 @@ The workflow writes its outputs to `output-XREFs/`. That folder, along with `gis
 
 ## Running the workflow
 From a terminal (`Mac->Terminal`;`Windows->CMD`), clone the repository and move into its folder:
+
+```bash
 git clone https://github.com/Ecosystem-Indicators-Workflows/TASVEG-XREF.git # this copies repository files to your local folder
 cd TASVEG-XREF # we make sure we are in the the local folder once we have all files
 quarto render #run files to lauch a html in your browser to view contents
 ```
+
 The rendered book is written to `_book/`; open `_book/index.html` in a web browser to view. Chapters build on outputs from earlier ones, so run them in the order listed in `_quarto.yml`.
 
 ## Running the workflow
@@ -75,6 +78,7 @@ See the [output-generation script](https://github.com/Ecosystem-Indicators-Workf
 ## Publish the book to GitHub Pages
 
 From the repository root, run:
+
 ```bash
 quarto publish gh-pages
 ```
