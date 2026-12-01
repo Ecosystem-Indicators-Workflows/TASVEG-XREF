@@ -23,6 +23,7 @@ gisdata/
 ├── LIST_TASVEG_50_STATEWIDE/
 │   └── TASVEG_5_0.{shp,dbf,shx,prj}
 └── TASVEG_5_0_Fire_Attributes_LUT.dbf
+```
 
 The workflow writes its outputs to output-XREFs/. That folder, along with gisdata/, is ignored by git.
 
