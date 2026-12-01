@@ -16,7 +16,7 @@ It is a joint output of the [ARDC Ecosystem Indicator Workflows (EIW) project](h
 
 ## Input data
 
-Expert membership tables are included in [`xrefdata/`](xrefdata/). TASVEG 5.0 is not included. Download and extract it from [theLIST Open Data](https://listdata.thelist.tas.gov.au/opendata/data/LIST_TASVEG_50_STATEWIDE.zip) (© State of Tasmania) under `gisdata/`, preserving this layout:
+Expert membership tables are included in [`xrefdata/`](xrefdata/). TASVEG 5.0 is not included in this repository. Download and extract it from [theLIST Open Data](https://listdata.thelist.tas.gov.au/opendata/data/LIST_TASVEG_50_STATEWIDE.zip) (© State of Tasmania) under `gisdata/`, preserving this layout:
 
 ```text
 gisdata/
