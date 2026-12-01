@@ -25,16 +25,15 @@ gisdata/
 └── TASVEG_5_0_Fire_Attributes_LUT.dbf
 ```
 
-The workflow writes its outputs to output-XREFs/. That folder, along with gisdata/, is ignored by git.
+The workflow writes its outputs to `output-XREFs/`. That folder, along with `gisdata/`, is ignored by git.
 
 ## Running the workflow
-From a terminal (Mac->Terminal;Windows->CMD), clone the repository and move into its folder:
-```
+From a terminal (`Mac->Terminal`;`Windows->CMD`), clone the repository and move into its folder:
 git clone https://github.com/Ecosystem-Indicators-Workflows/TASVEG-XREF.git # this copies repository files to your local folder
 cd TASVEG-XREF # we make sure we are in the the local folder once we have all files
 quarto render #run files to lauch a html in your browser to view contents
 ```
-The rendered book is written to _book/; open _book/index.html in a browser. Chapters build on outputs from earlier ones, so run them in the order listed in _quarto.yml.
+The rendered book is written to `_book/`; open `_book/index.html` in a web browser to view. Chapters build on outputs from earlier ones, so run them in the order listed in `_quarto.yml`.
 
 ## Running the workflow
 
@@ -55,7 +54,7 @@ The rendered book is written to `_book/`. Open `_book/index.html` in a browser t
 
 ### Reproduce the TASVEG output files
 
-To regenerate the data products, run the scripts from the repository root. If the TASVEG source data is not already available in `gisdata/`, download it first. The download script requires `wget`.
+To regenerate the data products, run the scripts from the repository root. If the TASVEG source data is not already available in `gisdata/`, download it first. The download script requires [`wget`](https://www.gnu.org/software/wget/).
 
 ```bash
 R --vanilla < inc/TASVEG-data-download.R \
