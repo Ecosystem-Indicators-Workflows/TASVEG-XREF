@@ -1,3 +1,9 @@
+---
+format:
+  gfm:
+    code-overflow: wrap
+---
+
 # Cross-referencing Tasmanian Terrestrial Ecosystems (`TASVEG-XREF`)
 
 A reproducible workflow that cross-references the 159 mapping units of TASVEG 5.0, Tasmania’s vegetation map, to the ecosystem functional groups of the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org).
