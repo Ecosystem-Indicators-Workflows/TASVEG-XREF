@@ -1,9 +1,10 @@
-# Cross-referencing Tasmanian Terrestrial Ecosystems (TASVEG-XREF)
-A reproducible workflow that cross-references the 159 mapping units of TASVEG 5.0, Tasmania’s vegetation map, to the ecosystem functional groups of the IUCN Global Ecosystem Typology (GET).
+# Cross-referencing Tasmanian Terrestrial Ecosystems (`TASVEG-XREF`)
 
-Five expert interpreters assigned each TASVEG unit to IUCN GET units over two rounds. This workflow cleans and validates their membership tables, measures how well the interpreters agree and how uncertain each assignment is, then summarises and maps the results. The whole workflow is written as a Quarto book.
+A reproducible workflow that cross-references the 159 mapping units of TASVEG 5.0, Tasmania’s vegetation map, to the ecosystem functional groups of the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org).
 
-It is a joint output of the ARDC Ecosystem Indicators Workflows (EIW) project and the ARC Industry Laureate Fellowship Foundations for leading the nature positive ecosystem conservation agenda (IL240100030).
+Five expert interpreters assigned each TASVEG unit to IUCN GET units over two rounds. This workflow cleans and validates their membership tables, measures how well the interpreters agree and how uncertain each assignment is, then summarises and maps the results. The whole workflow is written as a [Quarto](https://quarto.org) book.
+
+It is a joint output of the [ARDC Ecosystem Indicator Workflows (EIW) project](https://ardc.edu.au/project/ecosystem-indicator-workflows/) and the ARC Industry Laureate Fellowship Foundations for leading the nature positive ecosystem conservation agenda (IL240100030).
 
 ## Keywords
 `#tasmania`, `#tasveg`, `#ecosystem-classification`, `#quarto`, `#r`, `#expert-elicitation`, `#ardc`.
