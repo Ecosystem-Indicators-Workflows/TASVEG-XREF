@@ -168,7 +168,7 @@ high_confidence = (membership_arr >= 0.8) & (supporting_arr == 5)
 target_high_confidence = np.where(high_confidence, target_arr, np.nan)
 ```
 
-## Fair Check
+## FAIR Check
 What it does:
 - Assesses a workflow repository against the ARDC FAIR Software Checklist v0.2 and EIW’s target scores.
 - Scores 15 questions across Findable, Accessible, Interoperable, and Reusable.
