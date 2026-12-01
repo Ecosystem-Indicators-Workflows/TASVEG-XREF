@@ -1,38 +1,48 @@
-# Cross-referencing Tasmanian Terrestrial Ecosystems (TASVEG-XREF)
-A reproducible workflow that cross-references the 159 mapping units of TASVEG 5.0, Tasmania’s vegetation map, to the ecosystem functional groups of the IUCN Global Ecosystem Typology (GET).
+---
+format:
+  gfm:
+    code-overflow: wrap
+---
 
-Five expert interpreters assigned each TASVEG unit to IUCN GET units over two rounds. This workflow cleans and validates their membership tables, measures how well the interpreters agree and how uncertain each assignment is, then summarises and maps the results. The whole workflow is written as a Quarto book.
+# Cross-referencing Tasmanian Terrestrial Ecosystems (`TASVEG-XREF`)
 
-It is a joint output of the ARDC Ecosystem Indicators Workflows (EIW) project and the ARC Industry Laureate Fellowship Foundations for leading the nature positive ecosystem conservation agenda (IL240100030).
+A reproducible workflow that cross-references the 159 mapping units of TASVEG 5.0, Tasmania’s vegetation map, to the ecosystem functional groups of the [IUCN Global Ecosystem Typology (GET)](https://global-ecosystems.org).
+
+Five expert interpreters assigned each TASVEG unit to IUCN GET units over two rounds. This workflow cleans and validates their membership tables, measures how well the interpreters agree and how uncertain each assignment is, then summarises and maps the results. The whole workflow is written as a [Quarto](https://quarto.org) book.
+
+It is a joint output of the [ARDC Ecosystem Indicator Workflows (EIW) project](https://ardc.edu.au/project/ecosystem-indicator-workflows/) and the ARC Industry Laureate Fellowship Foundations for leading the nature positive ecosystem conservation agenda (IL240100030).
 
 ## Keywords
 `#tasmania`, `#tasveg`, `#ecosystem-classification`, `#quarto`, `#r`, `#expert-elicitation`, `#ardc`.
 
 ## Requirements
-- R ≥ 4.3, Quarto ≥ 1.4, and Jupyter with the R kernel (IRkernel) for the .ipynb chapters
-- CRAN packages: here dplyr tidyr readr readxl stringr tibble rlang ggplot2 cowplot DT foreign sf terra fasterize units foreach IRkernel
-- ecoSynthesis, installed with remotes::install_github("Ecosystem-Indicators-Workflows/ecoSynthesis")
+- R ≥ 4.3, Quarto ≥ 1.4, and Jupyter with the R kernel (IRkernel) for the `.ipynb` chapters
+- CRAN packages: `here` `dplyr` `tidyr` `readr` `readxl` `stringr` `tibble` `rlang` `ggplot2` `cowplot` `DT` `foreign` `sf` `terra` `fasterize` `units` `foreach` `IRkernel`
+- `ecoSynthesis`, installed with `pak::pak("Ecosystem-Indicators-Workflows/ecoSynthesis")` 
 
 ## Input data
 
-Expert membership tables are included in [`xrefdata/`](xrefdata/). TASVEG 5.0 is not included. Download and extract it from [theLIST Open Data](https://listdata.thelist.tas.gov.au/opendata/data/LIST_TASVEG_50_STATEWIDE.zip) (© State of Tasmania) under `gisdata/`, preserving this layout:
+Expert membership tables are included in [`xrefdata/`](xrefdata/). TASVEG 5.0 is not included in this repository. Download and extract it from [theLIST Open Data](https://listdata.thelist.tas.gov.au/opendata/data/LIST_TASVEG_50_STATEWIDE.zip) (© State of Tasmania) under `gisdata/`, preserving this layout:
 
 ```text
 gisdata/
 ├── LIST_TASVEG_50_STATEWIDE/
 │   └── TASVEG_5_0.{shp,dbf,shx,prj}
 └── TASVEG_5_0_Fire_Attributes_LUT.dbf
+```
 
-The workflow writes its outputs to output-XREFs/. That folder, along with gisdata/, is ignored by git.
+The workflow writes its outputs to `output-XREFs/`. That folder, along with `gisdata/`, is ignored by git.
 
 ## Running the workflow
-From a terminal (Mac->Terminal;Windows->CMD), clone the repository and move into its folder:
-```
+From a terminal (`Mac->Terminal`;`Windows->CMD`), clone the repository and move into its folder:
+
+```bash
 git clone https://github.com/Ecosystem-Indicators-Workflows/TASVEG-XREF.git # this copies repository files to your local folder
 cd TASVEG-XREF # we make sure we are in the the local folder once we have all files
 quarto render #run files to lauch a html in your browser to view contents
 ```
-The rendered book is written to _book/; open _book/index.html in a browser. Chapters build on outputs from earlier ones, so run them in the order listed in _quarto.yml.
+
+The rendered book is written to `_book/`; open `_book/index.html` in a web browser to view. Chapters build on outputs from earlier ones, so run them in the order listed in `_quarto.yml`.
 
 ## Running the workflow
 
@@ -53,7 +63,7 @@ The rendered book is written to `_book/`. Open `_book/index.html` in a browser t
 
 ### Reproduce the TASVEG output files
 
-To regenerate the data products, run the scripts from the repository root. If the TASVEG source data is not already available in `gisdata/`, download it first. The download script requires `wget`.
+To regenerate the data products, run the scripts from the repository root. If the TASVEG source data is not already available in `gisdata/`, download it first. The download script requires [`wget`](https://www.gnu.org/software/wget/).
 
 ```bash
 R --vanilla < inc/TASVEG-data-download.R \
@@ -74,6 +84,7 @@ See the [output-generation script](https://github.com/Ecosystem-Indicators-Workf
 ## Publish the book to GitHub Pages
 
 From the repository root, run:
+
 ```bash
 quarto publish gh-pages
 ```
@@ -163,13 +174,16 @@ high_confidence = (membership_arr >= 0.8) & (supporting_arr == 5)
 target_high_confidence = np.where(high_confidence, target_arr, np.nan)
 ```
 
-## Fair Check
+## FAIR Check
+
 What it does:
-- Assesses a workflow repository against the ARDC FAIR Software Checklist v0.2 and EIW’s target scores.
-- Scores 15 questions across Findable, Accessible, Interoperable, and Reusable.
+
+- Assesses a workflow repository against the [ARDC FAIR Software Checklist v0.2](https://fairsoftwarechecklist.net/v0.2/) and EIW’s target scores.
+- Scores 15 questions across the FAIR principles Findable, Accessible, Interoperable, and Reusable.
 - Reports evidence for points earned and specific gaps to address.
 
 How it works:
+
 - The R script checks repository evidence such as tracked files, README instructions, licences, Git tags, data formats, dependency files, and citation metadata.
 - A YAML settings file supplies details that the script can’t reliably detect, such as output formats, whether input data is included, and any evidence overrides.
 - It compares each current score with the EIW target and totals the results by FAIR principle.
