@@ -10,9 +10,9 @@ It is a joint output of the [ARDC Ecosystem Indicator Workflows (EIW) project](h
 `#tasmania`, `#tasveg`, `#ecosystem-classification`, `#quarto`, `#r`, `#expert-elicitation`, `#ardc`.
 
 ## Requirements
-- R ≥ 4.3, Quarto ≥ 1.4, and Jupyter with the R kernel (IRkernel) for the .ipynb chapters
-- CRAN packages: here dplyr tidyr readr readxl stringr tibble rlang ggplot2 cowplot DT foreign sf terra fasterize units foreach IRkernel
-- ecoSynthesis, installed with remotes::install_github("Ecosystem-Indicators-Workflows/ecoSynthesis")
+- R ≥ 4.3, Quarto ≥ 1.4, and Jupyter with the R kernel (IRkernel) for the `.ipynb` chapters
+- CRAN packages: `here` `dplyr` `tidyr` `readr` `readxl` `stringr` `tibble` `rlang` `ggplot2` `cowplot` `DT` `foreign` `sf` `terra` `fasterize` `units` `foreach` `IRkernel`
+- `ecoSynthesis`, installed with `pak::pak("Ecosystem-Indicators-Workflows/ecoSynthesis")` 
 
 ## Input data
 
